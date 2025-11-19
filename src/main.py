@@ -8,6 +8,10 @@ from src.bot.bot import setup_bot
 from src.config.config import Config
 from src.utils.logger import setup_logger
 
+# Create necessary directories
+os.makedirs('logs', exist_ok=True)
+os.makedirs('data', exist_ok=True)
+
 # Setup logger
 logger = setup_logger(__name__)
 

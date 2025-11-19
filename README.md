@@ -84,6 +84,33 @@ A powerful Telegram bot that helps users find the best yield opportunities in De
    ./run.sh
    ```
 
+### Railway Deployment
+
+1. **Push your code to GitHub/GitLab/Bitbucket**
+
+2. **Deploy on Railway:**
+   - Go to [railway.app](https://railway.app) and sign in
+   - Click "New Project" → "Deploy from GitHub repo"
+   - Select your repository
+   - Railway will automatically detect Python and use the `Procfile`
+
+3. **Set Environment Variables in Railway:**
+   - Go to your project → Variables tab
+   - Add:
+     ```
+     TELEGRAM_BOT_TOKEN=your_telegram_bot_token
+     FIREWORKS_API_KEY=your_fireworks_api_key
+     BOT_NAME=Dex Defi Bot
+     LOG_LEVEL=INFO
+     ```
+
+4. **Deploy:**
+   - Railway will automatically build and deploy
+   - Check logs to verify the bot started successfully
+   - Test your bot on Telegram with `/start`
+
+For detailed Railway deployment instructions, see [RAILWAY_DEPLOY.md](RAILWAY_DEPLOY.md)
+
 ## 🏗️ Project Structure
 
 ```
